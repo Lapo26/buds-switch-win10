@@ -49,3 +49,7 @@ El mensaje de doble conexión y el formato del canal los documentaron estos proy
   más funciones. Este no está relacionado con él.
 
 Sin relación con Samsung. "Galaxy Buds" es una marca de Samsung Electronics.
+
+## Licencia
+
+[MIT](LICENSE)
